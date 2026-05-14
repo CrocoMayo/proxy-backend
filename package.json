@@ -1,0 +1,12 @@
+{
+  "name": "proxy-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@tomphttp/bare-server-node": "^2.0.6",
+    "express": "^4.22.2"
+  }
+}
